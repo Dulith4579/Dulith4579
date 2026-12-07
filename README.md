@@ -31,6 +31,7 @@
 |:--|:--|:--|
 | 🎙️ **[Human-like Voice AI](https://github.com/YOUR_USERNAME/REPO)** | Extracts ~73 conversational features per turn from 12.9 h of podcast audio, fine-tunes Qwen2.5-3B to talk like a person, and voices it with Orpheus TTS. Turn timing validated against reference labels (overlap 67% vs 67%). | pyannote · faster-whisper · Unsloth · LoRA · Ollama · Orpheus |
 | ⚖️ **[Law AI](https://github.com/YOUR_USERNAME/REPO)** | RAG assistant answering questions over Sri Lankan law with cited sources. Eval pipeline in progress. | Python · [vector DB] · [LLM] |
+| ⚖️ **[Affordability oengine ](https://github.com/YOUR_USERNAME/REPO)** |  in progress. | Python · [] · [ ] |
 | 📊 **[Brand Insight Dashboard](https://github.com/YOUR_USERNAME/REPO)** | Tracks a brand's sales decline as loyal customers switch to generic products. | Python · [dashboard tool] |
 
 ---
